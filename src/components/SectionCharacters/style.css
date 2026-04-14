@@ -1,0 +1,17 @@
+.section-characters {
+    background-color: var(--color-l-black);
+}
+
+.section-characters h2, span{
+    color: var(--color-white);
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 130%;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.section-characters span {
+    color: var(--color-primary);
+}
