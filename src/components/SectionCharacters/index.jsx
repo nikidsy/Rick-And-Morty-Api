@@ -5,24 +5,25 @@ import Card from '../Card'
 
 export const SectionCharacters = () => {
 
-    const [characters, SectionCharacters] = useState([])
+    const [characters, setCharacters] = useState([])
 
     useEffect(() => {
         axios.get("https://rickandmortyapi.com/api/character")
              .then(res => {
-                console.log(res.data.results)
-                SectionCharacters(res.data.results)
+                setCharacters(res.data.results)
             })
     }, [])
 
     return(
         <section className="section-characters">
             <h2>Nossos <span>Personagens</span></h2>
+
             <div className="container-cards-characters">
                 {characters.map((character) => (
                     <Card
+                        key={character.id}
                         image={character.image}
-                        nome={character.nome}
+                        name={character.name}
                         specie={character.species}
                         status={character.status}
                         location={character.origin.name}
