@@ -9,6 +9,7 @@ export const Card = ({image, name, specie, status, location}) => {
         <div className="card-characters">
             <img src={image} alt={name} />
             <h3>{name}</h3>
+
             <div className="description-characters">
                 <ul>
                     <li>

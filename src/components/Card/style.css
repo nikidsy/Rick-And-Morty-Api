@@ -7,34 +7,38 @@
     background-color: var(--color-g-black);
     border-radius: 20px;
     padding: 30px 20px;
-    width: 293px;
+    width: 100%;
+    max-width: 293px;
     height: 422px;
-    margin: 118px;
-    margin-top: 152px;
+    margin: 0 auto;
 }
 
 .card-characters > img {
-    width: 253px;
+    width: 100%;
     height: 216px;
-    border-radius: 50px;
+    border-radius: 20px;
+    object-fit: cover;
 }
 
 .card-characters h3 {
     font-size: 20px;
     font-weight: bold;
     color: var(--color-white);
-    margin: 0 auto;
+    text-align: center;
+    width: 100%;
 }
 
-.description-characters ul{
+.description-characters ul {
     display: flex;
     flex-direction: column;
     gap: 10px;
     list-style: none;
     color: var(--color-white);
+    padding: 0;
 }
 
 .description-characters ul li {
     display: flex;
     gap: 10px;
+    align-items: center;
 }
