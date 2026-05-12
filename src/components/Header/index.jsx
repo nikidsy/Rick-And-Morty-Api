@@ -5,7 +5,7 @@ export const Header = () => {
     return (
         <header>
             <div className="header-wrapper">
-                <a href="" target={"_blank"}>
+                <a href="https://github.com/nikidsy" target={"_blank"}>
                     <span>nikidsy</span>
                     <img src={logoGitHub} alt="Logo GitHub" />
                 </a>
